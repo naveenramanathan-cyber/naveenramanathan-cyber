@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey, I'm Naveen 👋
 
-<!--
-**naveenramanathan-cyber/naveenramanathan-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Designer • Entrepreneur • Founder @ Nomads
 
-Here are some ideas to get you started:
+Building premium websites that convert.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently:
+⚡ Scaling Nomads
+🚀 Learning React + Next.js
+🎯 Goal: $10k/mo
+
+---
+
+## Tech Stack
+
+Framer • React • Tailwind • TypeScript • Figma
+
+---
+
+## Projects
+
+Nomads
+Portfolio
+Atlas
